@@ -1,0 +1,7 @@
+gradio>=5,<7
+groq
+faiss-cpu
+fastembed
+pypdfium2
+pillow
+numpy
